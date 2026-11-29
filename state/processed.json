@@ -2471,6 +2471,17 @@
       "status": "skipped",
       "has_audio": false,
       "reason": "video_not_accessible"
+    },
+    "1yOixAfUbDc": {
+      "title": "【松田学のニュース解説】イラン小康状態は見せかけ？神経戦で広がる打撃　自制要請が効かぬロシア恐るべし！",
+      "published": "2026-11-29T12:00:29+00:00",
+      "channel_id": "UCAN0E9cZN7n22Ka1-TuVb-Q",
+      "channel_name": "松田政策研究所チャンネル",
+      "url": "https://www.youtube.com/watch?v=1yOixAfUbDc",
+      "generated_at": "2026-11-29T20:21:05.287064+00:00",
+      "status": "skipped",
+      "has_audio": false,
+      "reason": "video_not_accessible"
     }
   }
 }
